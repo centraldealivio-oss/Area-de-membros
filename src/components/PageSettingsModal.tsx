@@ -62,7 +62,7 @@ export const PageSettingsModal: React.FC<PageSettingsModalProps> = ({
 
     onSaveConfig({
       ...draft,
-      creatorName: draft.creatorName.trim() || 'EDUARDA LIMA',
+      creatorName: draft.creatorName.trim() || 'GEOVANNA LOPES',
       subtitle: draft.subtitle.trim() || 'Mande um presentinho e apareça no ranking!',
       monthLabel: draft.monthLabel.trim() || 'Dezembro/2026',
       prizeTitle: draft.prizeTitle.trim() || 'videochamada exclusiva',

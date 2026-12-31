@@ -1,13 +1,13 @@
 import { DonorEntry, GiftPageConfig, StoredOrderContact } from '../types';
 
 const DONORS_STORAGE_KEY = 'presentinhos_donors_v1';
-const CONFIG_STORAGE_KEY = 'presentinhos_config_v2';
+const CONFIG_STORAGE_KEY = 'presentinhos_config_v3';
 const CONTACTS_STORAGE_KEY = 'presentinhos_contacts_v1';
 
 export const DEFAULT_LIVEPIX_URL = 'https://livepix.gg/dudixslima';
 
 export const DEFAULT_CONFIG: GiftPageConfig = {
-  creatorName: 'EDUARDA LIMA',
+  creatorName: 'GEOVANNA LOPES',
   subtitle: 'Mande um presentinho e apareça no ranking!',
   coverImageUrl: '',
   monthLabel: 'Dezembro/2026',

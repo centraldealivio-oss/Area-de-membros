@@ -47,7 +47,7 @@ export function generatePixPayload({
   txid,
 }: PixPayloadParams): string {
   const cleanKey = pixKey.trim() || 'contato@centraldealivio.com.br';
-  const cleanName = (stripAccents(merchantName).toUpperCase() || 'EDUARDA LIMA').slice(0, 25);
+  const cleanName = (stripAccents(merchantName).toUpperCase() || 'GEOVANNA LOPES').slice(0, 25);
   const cleanCity = (stripAccents(merchantCity).toUpperCase() || 'SAO PAULO').slice(0, 15);
   const cleanTxid = (txid ? stripAccents(txid).replace(/\s+/g, '') : `PRESENTE${Date.now().toString().slice(-6)}`)
     .toUpperCase()
