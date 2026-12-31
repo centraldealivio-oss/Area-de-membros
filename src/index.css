@@ -1,1 +1,68 @@
 @import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-blush-canvas: #fff2f6;
+  --color-blush-soft: #ffe4ee;
+  --color-blush-border: #f6d1e0;
+  --color-rose-brand: #e11d74;
+  --color-rose-brand-dark: #c21462;
+  --color-rose-deep: #8b0d49;
+  --color-pix-green: #06c755;
+  --color-pix-green-dark: #05ad49;
+  --color-plum-ink: #241421;
+  --color-plum-muted: #6b5261;
+}
+
+@layer base {
+  html {
+    background-color: #fff2f6;
+    color: #241421;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #fff2f6;
+    color: #241421;
+    min-height: 100vh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes softFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-soft-up {
+  animation: softFadeUp 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-up {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
